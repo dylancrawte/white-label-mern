@@ -1,8 +1,9 @@
 # White - Label MERN Stack Application
 
 Mobile application featuring basic features, ready to take your idea off the ground, without the boring set up!
-- React Native Expo frontend
-- MongoDB backend connected
+- React Native Expo frontend, with file based routing
+- Node JS & Express backend (REST API's)
+- MongoDB 
 - Clerk Authentication
 - Dockerized
 
